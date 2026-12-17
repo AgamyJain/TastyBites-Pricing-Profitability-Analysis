@@ -115,9 +115,17 @@ Identify products and categories that merit further review and propose pricing o
 
 ## Dashboard Preview
 
-![TastyBites Pricing and Profitability Dashboard](images/TastyBites_Pricing_Profitability_Dashboard.png)
+### Dashboard View 1
 
-[Open the dashboard PDF](dashboard/TastyBites_Pricing_Profitability_Dashboard.pdf)
+![TastyBites Pricing and Profitability Dashboard - View 1](Dashboard/TastyBites_Pricing_Profitability_Dashboard_1.jpg)
+
+### Dashboard View 2
+
+![TastyBites Pricing and Profitability Dashboard - View 2](Dashboard/TastyBites_Pricing_Profitability_Dashboard_2.jpg)
+
+**Full Dashboard PDF:**
+
+[View or download the TastyBites Pricing & Profitability Dashboard](Dashboard/TastyBites_Pricing_Profitability_Dashboard.pdf)
 
 ## Key Findings
 
@@ -141,14 +149,65 @@ Refer to the final report and dashboard for the complete findings.
 
 ```text
 TastyBites-Pricing-Profitability-Analysis/
+│
 ├── README.md
+│
 ├── data/
 │   └── tastybites_orders.csv
-├── dashboard/
+│
+├── Dashboard/
 │   ├── TastyBites_Pricing_Profitability_Dashboard.pbix
-│   └── TastyBites_Pricing_Profitability_Dashboard.pdf
+│   ├── TastyBites_Pricing_Profitability_Dashboard.pdf
+│   ├── TastyBites_Pricing_Profitability_Dashboard_1.jpg
+│   └── TastyBites_Pricing_Profitability_Dashboard_2.jpg
+│
 ├── report/
 │   └── TastyBites_Pricing_Profitability_Report.pdf
+│
 └── presentation/
     ├── TastyBites_Executive_Presentation.pptx
     └── TastyBites_Executive_Presentation.pdf
+```
+
+## How to Review the Project
+
+You can explore the project using the following files:
+
+| File | Purpose |
+|---|---|
+| `tastybites_orders.csv` | Source dataset used for the analysis |
+| `TastyBites_Pricing_Profitability_Dashboard.pbix` | Power BI file for exploring the interactive dashboard |
+| `TastyBites_Pricing_Profitability_Dashboard.pdf` | PDF export of the dashboard |
+| `TastyBites_Pricing_Profitability_Report.pdf` | Detailed project report covering the analysis and findings |
+| `TastyBites_Executive_Presentation.pptx` | Executive presentation summarizing the project |
+| `TastyBites_Executive_Presentation.pdf` | PDF version of the executive presentation |
+
+**Recommended Review Order:**
+
+1. Start with the dashboard preview images.
+2. Open the dashboard PDF to review the complete dashboard.
+3. Read the project report for methodology, findings, and recommendations.
+4. Open the `.pbix` file in Microsoft Power BI Desktop to explore the dashboard interactively.
+5. Refer to the source CSV dataset for the underlying data.
+6. Review the executive presentation for a concise project summary.
+
+## Limitations
+
+- The profit calculation is based on revenue minus product cost and does not include delivery expenses or other operating costs.
+- Therefore, calculated profit and profit margin should not be interpreted as the business's complete net profit or net profit margin.
+- Discount-related patterns indicate associations in the available data; they do not independently establish that discounts caused changes in profitability.
+- The analysis is based on the fields and records available in the supplied dataset. Findings should be interpreted within the scope of this case study.
+- Pricing, promotional, and bundling recommendations are suggestions for further evaluation and should be tested against actual business outcomes before implementation.
+
+## Author
+
+**Agamya Jain**
+
+- GitHub: [@AgamyJain](https://github.com/AgamyJain)
+- LinkedIn: [in/agamya-jain](https://www.linkedin.com/in/agamya-jain)
+
+---
+
+<p align="center">
+  <strong>Thank you for reviewing this project!</strong>
+</p>
